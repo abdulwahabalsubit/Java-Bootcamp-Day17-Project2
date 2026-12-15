@@ -9,10 +9,10 @@ void main() {
     Car car1 = new Car("car-00001", 4, route1);
     Car car2 = new Car("car-00002", 0, route2);
 
-//    Passinger passinger1 = new SubscribersPassingers("PS-000001", "Ali", car1, 40.57);
-//    Passinger passinger2 = new NonSubscribersPassingers("PNS-000001", "Mostafa", car2, 50, true);
-    Passinger passinger1 = new SubscribersPassingers("PS-000001", "Ali");
-    Passinger passinger2 = new NonSubscribersPassingers("PNS-000001", "Mostafa", false);
+    Passinger passinger1 = new SubscribersPassingers("PS-000001", "Ali", car1, 40.57);
+    Passinger passinger2 = new NonSubscribersPassingers("PNS-000001", "Mostafa", car2, 50, true);
+//    Passinger passinger1 = new SubscribersPassingers("PS-000001", "Ali");
+//    Passinger passinger2 = new NonSubscribersPassingers("PNS-000001", "Mostafa", false);
     try {
         passinger1.reservedCar(car1);
         passinger2.reservedCar(car2);
